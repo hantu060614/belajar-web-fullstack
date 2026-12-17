@@ -1,13 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Belajar web - Hamami</title>
 </head>
+
 <body>
-    <h1> Halo Nama saya Hamami Hamzah</h1>
-    <p>Hobi saya bermain game dan suka belajar</p>
-    <p>Percaya pada proses dan berubah menjadi lebih baik</p>
+    <header>
+        <h1> Halo Nama saya Hamami Hamzah</h1>
+        <p>Hobi saya bermain game dan suka belajar</p>
+        <p>Percaya pada proses dan berubah menjadi lebih baik</p>
+    </header>
+    <main>
+        <from action="/kirim-pesan" method="POST">
+            <div>
+                <label for="nama-lengkap">Nama Lengkap</label>
+                <input type="text" id="nama-lengkap" name="nama" placeholder="Masukan Nama mu disini" required>
+            </div>
+
+            <div>
+                <label for="email-user">Email</label>
+                <input type="email" id="email-user" name="email" placeholder="Masukan Email mu disini">
+            </div>
+
+            <div>
+                <input type="radio" name="pilih" value="web">Makan
+                <input type="radio" name="pilih">Minum
+                <input type="radio" name="pilih">Belajar
+            </div>
+
+            <div>
+                <select name="kategori" id="topik" option value="isi disini" required>Pilih Disini</select>
+            </div>
+
+            <div>
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" rows="4" required></textarea>
+            </div>
+            <button type="submit">Kirim Pesan</button>
+        </from>
+    </main>
 </body>
+
 </html>

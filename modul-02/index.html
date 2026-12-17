@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web saya</title>
+</head>
+<body>
+    <header>
+        <h1>Hamami Hamzah</h1>
+        <nav>
+            <ul><a href="#tentang">tentang</a></ul>
+            <ul><a href="#keahlian">keahlian</a></ul>
+            <ul><a href="#kontak">kontak</a></ul>
+        </nav>
+    </header>
+    <main>
+        <section id="tentang">
+            <h2>About Me</h2>
+            <img src="/coolcat.jpg" alt="Foto kucing">
+            <p>Saya memiliki foto kucing yg sangat<strong>Imut</strong></p>
+        </section>
+        <section id="keahlian">
+            <h2>Keahlian saya</h2>
+            <article>Saya Adalah seorang <strong>IT ETHUSIAST</strong> yg memiliki minat
+            dalam mempelajari Teknologi</article>
+            <article>Saya juga sedang belajar di kampus LP3I Cirebon dan menempuh
+                gelar D3, berikut Target kedepan saya :
+            </article>
+            <ul>Menjadi Senior IT Developer</ul>
+            <ul>Expert dalam bidang CyberSecurity</ul>
+            <ul>Menjadi Seorang Game Developer</ul>
+        </section>
+        <section id="kontak">
+            <h2>Hubungi Saya jika anda berminat melakukan kerja sama</h2>
+            <form action="/kirim-pesan" method="post">
+            <div>
+                <label for="nama-lengkap">Nama</label>
+                <input
+                type="text"
+                id="nama-user"
+                name="nama"
+                placeholder="Masukan Namamu"
+                required>
+            </div>
+            <div>
+                <label for="email-user">Email</label>
+                <input type="email" id="email-user" name="email"
+                placeholder="Masukan Emailmu"
+                required>
+            </div>
+            <div>
+            <label for="pilih">Pilih level pedas</label>
+            <select name="level" id="pilih=level">
+                <option value="">==Silahkan Pilih Level yg diinginkan==</option>
+                <option value="level1">Level 1</option>
+                <option value="level1">Level 2</option>
+                <option value="level1">Level 3</option>
+            </select>
+            </div>
+            <div>
+                <textarea id="pesan" name="pesan" rows="3" required></textarea>
+            </div>
+            <div>
+                <button type="submit">Kirim Pesan</button>
+            </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+   <p>Copyright (c) 2026 - Hamami Hamzah</p>
+   <a href="https://github.com/hantu060614/" target="_blank" rel="noopener noreferrer"></a>    
+    </footer>
+</body>
+</html>
